@@ -1,1 +1,8 @@
-Automação da recolha de logs e na análise dos padrões detetados nas execuções de sistemas (network packages, docker output, system calls...).
+## Epic 1 
+Automatizar recolha de logs de Docker.
+
+## Epic 2
+Capturar pacotes de rede com Wireshark.
+
+## Epic 3
+Uso de Application Profilers para a recolha de logs de chamadas de sistema (system calls).
