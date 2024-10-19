@@ -5,7 +5,7 @@
 
 ## Epic 1
 
-Definir e Configurar a LLM via API.
+Definir e configurar a LLM via API.
 
 ## Epic 2
 
