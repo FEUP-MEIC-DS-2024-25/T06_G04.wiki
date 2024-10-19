@@ -1,5 +1,5 @@
 ## Epic 1 
-Recolha de logs de Docker.
+Automatização da recolha de logs de Docker.
 
 ## Epic 2
 Capturar pacotes de rede com Wireshark.
