@@ -1,0 +1,1 @@
+Automação da recolha de logs e na análise dos padrões detetados nas execuções de sistemas (network packages, docker output, system calls...).
