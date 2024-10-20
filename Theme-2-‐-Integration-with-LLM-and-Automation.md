@@ -27,3 +27,21 @@ so that I can have a database for future queries and further analyses.
 As a user,
 I want the system to automatically send a sequence of logs to the LLM up to the last file,
 So that the analysis process is continuous and uninterrupted.
+
+
+## Epic 2.2 - Develop Prompts and Validate Pattern Analysis
+
+### User Story 2.2.1 - Create Basic Prompts for Analysing Patterns
+As a user,
+I want to use a predefined prompt to instruct the LLM to look for patterns in the logs,
+So that I can perform the initial analysis without having to write complex prompts.
+
+### User Story 2.2.2 - Customise Prompts for Specific Logs
+As a software engineer,
+I want to adjust the prompt according to the type of logs (network, system, Docker),
+so that I can optimise the detection of specific patterns from each data source.
+
+### User Story 2.2.3 - Comparing Detected Patterns with Known Patterns
+As an analyst,
+I want to compare the patterns detected by the LLM with the patterns documented in the repositories from which the logs were obtained,
+so that I can validate the accuracy of the LLM's analysis.
