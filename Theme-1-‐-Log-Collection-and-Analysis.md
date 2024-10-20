@@ -8,7 +8,7 @@ Description: This theme focuses on obtaining data, storing it, and preparing log
 
 ### User Story 1.1.1 - Collecting Logs from Docker Repositories
 As a software engineer,
-I want to run Docker repositories automatically and collect logs from each container,
+I want to run Docker repositories and collect logs from each container,
 so that I can use these logs to detect patterns in distributed services.
 
 ### User Story 1.1.2 - Network Package Capture with Wireshark
