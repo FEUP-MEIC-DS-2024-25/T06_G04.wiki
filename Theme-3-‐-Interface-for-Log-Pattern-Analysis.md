@@ -30,3 +30,9 @@ So that I can verify which is the level of certainty of each pattern.
 As a user, 
 I want to have a download button, 
 So that I can export a Markdown file with all the patterns.
+
+### User Stories 3.1.7 – Loading symbol
+As a user, 
+I want to have a loading symbol, 
+So that I can check if the tool is running.
+
