@@ -1,3 +1,5 @@
+Description: This theme centers on providing a user-friendly interface for comprehensive log pattern analysis. It focuses on creating a seamless experience for users to upload, view, and manage log files in various formats. By supporting multi-format file uploads, intuitive visual feedback, and accessible error handling, the tool empowers users to efficiently analyze logs and patterns.
+
 ## Epic: User Log Management
 This AI tool enables users to upload, view, and manage log files by providing options to handle multiple file formats and different log files at the same time.
 
